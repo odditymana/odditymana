@@ -6,8 +6,9 @@
 
 ## Projects
 
-- [PROOF](https://github.com/odditymana/proof) — 画像の構図（黄金比・白銀比）と配色を確かめるWebアプリ。計算はテストと GitHub Actions で確認
+- [SHELF](https://github.com/odditymana/shelf) — レコードを棚から抜く前に、2台のタンテと2chミキサーでDJセットを頭の中で組むためのWebアプリ
 - [TEST PRESSING](https://github.com/odditymana/test-pressing.git) — 手元の音源を、ターンテーブルの回転数とピッチで楽しむWebアプリ
+- [PROOF](https://github.com/odditymana/proof) — 画像の構図（黄金比・白銀比）と配色を確かめるWebアプリ。計算はテストと GitHub Actions で確認
 - [ODDITIMANA](https://github.com/odditymana/odditimana) — ポートフォリオサイト。HTML・CSS・JavaScript（バニラ）で制作
 
 ## Skills
